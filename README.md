@@ -1,12 +1,12 @@
 # Neo video Hub · APK 下载镜像
 
-这是 Neo video Hub（Android TV/IPTV 直播+点播客户端）的**公开 APK 下载镜像仓库**。源码在私有仓库 `Robincheng34/SourceHubTV`。
+这是 Neo video Hub（Android TV/IPTV 直播+点播客户端）的**公开 APK 下载镜像仓库**。源码在私有仓库 `Robincheng34/NeoVideoHub`。
 
 ## 直接下载
 
 - 最新版本：**v1.1.0**（versionCode 2）
-- Release 页（可直接点下载）：https://github.com/Robincheng34/SourceHubTV-apk/releases/latest
-- 直链：`https://github.com/Robincheng34/SourceHubTV-apk/releases/download/v1.1.0/NeoVideoHub-v1.1.0-release.apk`
+- Release 页（可直接点下载）：https://github.com/Robincheng34/NeoVideoHub-apk/releases/latest
+- 直链：`https://github.com/Robincheng34/NeoVideoHub-apk/releases/download/v1.1.0/NeoVideoHub-v1.1.0-release.apk`
 
 ## 安装说明
 
