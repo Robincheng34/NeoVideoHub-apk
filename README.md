@@ -11,8 +11,8 @@
 
 | 你的电视 | 下载文件 | 直链 |
 | --- | --- | --- |
-| **32 位 SOC 电视**（小米 T963D4 / TCL T972、Android 9/11、armeabi-v7a） | `NeoVideoHub-v1.1.0-32bit-armv7.apk` | https://github.com/Robincheng34/NeoVideoHub-apk/releases/download/v1.1.0/NeoVideoHub-v1.1.0-32bit-armv7.apk |
-| 64 位电视 / 手机（arm64-v8a，也可向下兼容 32 位） | `NeoVideoHub-v1.1.0-32bit-universal.apk` | https://github.com/Robincheng34/NeoVideoHub-apk/releases/download/v1.1.0/NeoVideoHub-v1.1.0-32bit-universal.apk |
+| **32 位 SOC 电视**（小米 T963D4 / TCL T972、Android 9/11、armeabi-v7a） | `NeoVideoHub-v1.1.0-32bit-armv7.apk` | https://github.com/Robincheng34/NeoVideoHub-apk/releases/download/v1.1.0-32bit/NeoVideoHub-v1.1.0-32bit-armv7.apk |
+| 64 位电视 / 手机（arm64-v8a，也可向下兼容 32 位） | `NeoVideoHub-v1.1.0-32bit-universal.apk` | https://github.com/Robincheng34/NeoVideoHub-apk/releases/download/v1.1.0-64bit/NeoVideoHub-v1.1.0-32bit-universal.apk |
 
 校验（32 位专版）：MD5 `7729e994f52a4e56f0d9c554f63e07f9` · 大小 24,838,817 字节
 校验（通用版）：MD5 `c6d4ce59cb01dd687b943be200d8cb52` · 大小 38,199,145 字节
