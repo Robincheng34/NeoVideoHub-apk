@@ -27,16 +27,14 @@
 - **4K片库实测分级（上一版）**：揭穿上游「标题写4K、实际1080p+HDR」虚标，按 `QualityVerdict` 双键证据分级（`真4K` / `实测1080P·标4K` / `未证实4K`）并证据排序。
 - **HDR 渲染不兼容熔断（上一版）**：老 GPU 遇到帧处理失败不再无限重试同源。
 
-## 历史版本
+## 版本历史
 
-| 版本文件 | 说明 |
-| --- | --- |
-| `NeoVideoHub-v1.1.0-32bit-universal.apk` | 32位适配 + 整栏导航（通用双架构） |
-| `NeoVideoHub-v1.1.0-32bit-armv7.apk` | 32位适配 + 整栏导航（纯32位专版） |
-| `NeoVideoHub-v1.1.0-4k-verdict.apk` | 4K片库实测分级 + HDR渲染熔断 |
-| `NeoVideoHub-v1.1.0-gpu-adaptive.apk` | GPU特效能力运行时自适应 |
-| `NeoVideoHub-v1.1.0-16kb-fix.apk` | `libncnn_ai.so` 16KB 页对齐（Android 15+） |
-| `NeoVideoHub-v1.1.0-release.apk` | 首个 1.1.0 发行包 |
+当前 Release 仅保留最新两个安装包，历史中间构建产物已清理。完整迭代记录见[源码仓提交历史](https://github.com/Robincheng34/NeoVideoHub/commits/main)。
+
+| 安装包 | 架构 | 说明 |
+| --- | --- | --- |
+| `NeoVideoHub-v1.1.0-32bit-armv7.apk` | armeabi-v7a | 当前最新 · 32位电视专版 |
+| `NeoVideoHub-v1.1.0-32bit-universal.apk` | arm64 + armv7 | 当前最新 · 通用版 |
 
 ## 安装说明
 
